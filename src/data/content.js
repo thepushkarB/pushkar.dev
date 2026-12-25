@@ -24,6 +24,32 @@ export const personal = {
 
 export const experience = [
   {
+    id: 'provaantech',
+    role: 'Full Stack Developer',
+    company: 'Provaantech',
+    period: 'Aug 2026 — Present',
+    remote: false,
+    bullets: [
+      'Engineered an enterprise real-time chat system with React, Node.js, and Socket.IO, featuring hierarchical RBAC for cross-organizational messaging, cursor-based pagination, and optimistic UI updates backed by automated failure recovery.',
+      'Architected a cross-repository Digital Visiting Card (VCard Studio) ecosystem across 3 services, integrating BullMQ async workers, AWS S3 storage, automated lead ingestion, and JIT self-healing fallbacks for zero-downtime offline resilience.',
+      'Replaced raster-based PDF exports with a browser-native vector print pipeline, implementing high-resolution VCard exports, dual QR code generation (web profiles and VCard 3.0), and a backend image proxy for cross-origin asset rendering.',
+      'Developed an AI-driven portfolio ingestion pipeline using headless Playwright and LLM semantic mapping, transforming uploaded HTML/CSS and React ZIP bundles into dynamic, reusable candidate portfolio templates.',
+      'Engineered role-specific onboarding spotlight tours across four enterprise roles using React, Redux Toolkit, and driver.js, with persistent backend progress tracking and reliable state restoration across sessions.',
+      'Revamped candidate portals and organizational hierarchy reporting with centralized analytics APIs, reusable UI component libraries, and 10+ interactive product showcases powered by SVG kinetic motion and responsive CSS Modules.',
+    ],
+    tags: [
+      'React',
+      'Redux Toolkit',
+      'Node.js',
+      'Socket.IO',
+      'BullMQ',
+      'AWS S3',
+      'Playwright',
+      'driver.js',
+      'CSS Modules',
+    ],
+  },
+  {
     id: 'waybeyond',
     role: 'Full Stack Developer',
     company: 'Waybeyond Tech',
@@ -254,23 +280,23 @@ export const skills = [
   },
   {
     dir: 'frontend/',
-    items: ['React.js', 'Next.js', 'Vite', 'Tailwind CSS'],
+    items: ['React.js', 'Next.js', 'Vite', 'Redux Toolkit', 'Tailwind CSS', 'Framer Motion'],
   },
   {
     dir: 'backend/',
-    items: ['Node.js', 'Express.js', 'Hapi.js', 'FastAPI', 'REST APIs'],
+    items: ['Node.js', 'Express.js', 'Hapi.js', 'FastAPI', 'REST APIs', 'Socket.IO', 'WebSockets'],
   },
   {
-    dir: 'databases/',
-    items: ['MongoDB'],
+    dir: 'databases-infra/',
+    items: ['MongoDB', 'Mongoose', 'Redis', 'BullMQ', 'AWS S3'],
   },
   {
     dir: 'ai-genai/',
-    items: ['Google Gemini', 'MCP', 'Pinecone', 'HuggingFace', 'Prompt Engineering', 'Antigravity', 'Claude Code'],
+    items: ['OpenAI', 'Google Gemini', 'MCP', 'Pinecone', 'HuggingFace', 'Prompt Engineering', 'Playwright', 'Antigravity', 'Claude Code'],
   },
   {
     dir: 'tools/',
-    items: ['AWS S3', 'Git', 'GitHub', 'Postman', 'Netlify', 'Swagger/OpenAPI'],
+    items: ['Git', 'GitHub', 'Postman', 'Swagger/OpenAPI', 'Netlify'],
   },
 ];
 
