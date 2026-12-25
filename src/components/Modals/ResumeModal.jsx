@@ -128,7 +128,7 @@ function useExtraction() {
 
 
 const TELEMETRY_ROWS = [
-    { key: 'TARGET',      val: 'PUSHKAR_RESUME_NEOIII.PDF', highlight: 'green'  },
+    { key: 'TARGET',      val: 'PUSHKAR_BANKAR_RESUME_NEOIV.PDF', highlight: 'green'  },
     { key: 'COMPRESSION', val: 'MIDDLE-OUT*',               highlight: 'violet' },
     { key: 'ENCRYPTION',  val: 'BYPASSED (CHOOM CLEARANCE)',highlight: 'amber'  },
     { key: 'BASELINE',    val: 'CELLS INTERLINKED',         highlight: 'dim'    },
@@ -182,7 +182,7 @@ export default function ResumeModal({ onClose }) {
         // attach pdf link/path
         a.href = personal.resumeFile;
         // tells browser to save file instead of navigating to it
-        a.download = 'Pushkar_resume_neoiii.pdf';
+        a.download = 'Pushkar_Bankar_Resume_neoiv.pdf';
         // add download element: appending the 'a' tag in DOM is required for cross-origin PDF links to download
         document.body.appendChild(a);
         // simulate mouse click
