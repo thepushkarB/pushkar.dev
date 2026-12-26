@@ -127,6 +127,12 @@
   background-size: 11px 11px;
 }
 
+.halftoneRed {
+  background-color: #0d0405;
+  background-image: radial-gradient(circle, #ff4d5a 1.5px, transparent 1.5px);
+  background-size: 11px 11px;
+}
+
 /* CRT Scan-Line Sweep on Card Header Hover */
 .cardHeaderZone::after {
   content: '';
@@ -196,6 +202,7 @@
   border: 1px solid var(--border);
   color: var(--text-dimmer);
   letter-spacing: 0.05em;
+  backdrop-filter: blur(4px);
 }
 
 /* Card Body Zone */

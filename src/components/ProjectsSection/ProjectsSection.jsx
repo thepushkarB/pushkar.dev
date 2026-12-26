@@ -30,6 +30,7 @@ const ACCENT_MAP = {
   violet: styles.halftoneViolet,
   amber: styles.halftoneAmber,
   cyan: styles.halftoneCyan,
+  red: styles.halftoneRed,
 };
 
 export default function ProjectsSection() {

@@ -214,7 +214,7 @@ export const projects = {
       ],
       tags: ['Next.js','Hapi.js', 'SSE', 'JWT', 'Tesseract', 'Xlsx', 'Twilio', 'Node.js', 'MongoDB', 'AWS S3'],
       link: null,
-      accent: 'amber',
+      accent: 'red',
     },
     {
       id: 'rayib',

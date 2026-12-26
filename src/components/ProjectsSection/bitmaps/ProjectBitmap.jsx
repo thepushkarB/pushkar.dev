@@ -9,6 +9,8 @@
 
 import OverwatcherEye from "./OverwatcherEye";
 import TicketTamerCanvas from "./TicketTamerCanvas";
+import CollaboratorCanvas from "./CollaboratorCanvas";
+import RayibCanvas from "./RayibCanvas";
 
 export default function ProjectBitmap({ projectId, accent, isHovered }) {
   switch (projectId) {
@@ -18,11 +20,13 @@ export default function ProjectBitmap({ projectId, accent, isHovered }) {
     case "ticket-tamer":
       return <TicketTamerCanvas isHovered={isHovered} />;
 
+    case "collaborator":
+      return <CollaboratorCanvas isHovered={isHovered} />;
+
+    case "rayib":
+      return <RayibCanvas isHovered={isHovered} />;
+
     // Upcoming project cards:
-    // case "collaborator":
-    //   return <CollaboratorCanvas isHovered={isHovered} />;
-    // case "rayib":
-    //   return <RayibCanvas isHovered={isHovered} />;
     // case "catalogue":
     //   return <CatalogueCanvas isHovered={isHovered} />;
 
