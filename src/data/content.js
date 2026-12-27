@@ -202,6 +202,21 @@ export const projects = {
   ],
   work: [
     {
+      id: 'prohirey',
+      title: 'ProHirey',
+      type: 'Provaantech',
+      description:
+        'SaaS & consumer AI hiring suite with candidate portals, AI voice/video interviews, dual-cam proctored tests, VCard studio, and agency hiring.',
+      bullets: [
+        'Enterprise RBAC real-time chat with React, Node.js, Socket.IO & cursor pagination.',
+        'Cross-service VCard Studio with BullMQ workers, AWS S3, vector PDF & dual QR exports.',
+        'AI screening agents, dual-cam proctored tests & Playwright + LLM portfolio ingestion.',
+      ],
+      tags: ['React', 'Redux Toolkit', 'Node.js', 'Socket.IO', 'BullMQ', 'AWS S3', 'Playwright', 'driver.js'],
+      link: null,
+      accent: 'orange',
+    },
+    {
       id: 'collaborator',
       title: 'Collaborator',
       type: 'Waybeyond Tech',
@@ -231,6 +246,8 @@ export const projects = {
       link: null,
       accent: 'cyan',
     },
+  ],
+  archive: [
     {
       id: 'catalogue',
       title: 'Catalogue Management System',
@@ -246,8 +263,6 @@ export const projects = {
       link: null,
       accent: 'violet',
     },
-  ],
-  archive: [
     {
       id: 'lit-lib',
       title: 'Lit Lib',
@@ -262,13 +277,13 @@ export const projects = {
       tags: ['Vite-React', 'HuggingFace', 'Gradio', 'Netlify'],
       link: 'https://github.com/thepushkarB/freaky-pixel-machine',
     },
-    {
-      id: 'forbidden-bulk',
-      title: 'Forbidden Bulk',
-      description: 'Fitness journey web app with clean UI and workout guidance/routines.',
-      tags: ['Vite-React', 'Tailwind CSS', 'Netlify'],
-      link: 'https://github.com/thepushkarB/forbiddenBulk',
-    },
+    // {
+    //   id: 'forbidden-bulk',
+    //   title: 'Forbidden Bulk',
+    //   description: 'Fitness journey web app with clean UI and workout guidance/routines.',
+    //   tags: ['Vite-React', 'Tailwind CSS', 'Netlify'],
+    //   link: 'https://github.com/thepushkarB/forbiddenBulk',
+    // },
   ],
 };
 

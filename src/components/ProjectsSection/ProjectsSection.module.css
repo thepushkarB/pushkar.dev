@@ -133,6 +133,12 @@
   background-size: 11px 11px;
 }
 
+.halftoneOrange {
+  background-color: #090608;
+  background-image: radial-gradient(circle, #ff781f 1.5px, transparent 1.5px);
+  background-size: 11px 11px;
+}
+
 /* CRT Scan-Line Sweep on Card Header Hover */
 .cardHeaderZone::after {
   content: '';

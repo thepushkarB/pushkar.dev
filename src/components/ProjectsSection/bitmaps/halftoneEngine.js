@@ -131,7 +131,7 @@ export function bakeVectorToHalftone({
 }
 
 /**
- * Draws a pre-baked halftone dot list snapped to `step` with optional opacity.
+ * Draws a pre-baked halftone dot list snapped to `step` with optional opacity and uniform scale.
  */
 export function drawBakedDots(
   ctx,
@@ -140,17 +140,26 @@ export function drawBakedDots(
   originY,
   step,
   dotScale = 0.38,
-  alpha = 1
+  alpha = 1,
+  scale = 1,
+  centerPx = null
 ) {
-  if (!baked || !baked.dots.length || alpha <= 0) return;
+  if (!baked || !baked.dots.length || alpha <= 0 || scale <= 0) return;
 
-  const radius = step * dotScale;
+  const radius = step * dotScale * (scale < 0.8 ? 0.85 : 1);
+  const cx = centerPx ? centerPx.x : originX + (baked.w * step) / 2;
+  const cy = centerPx ? centerPx.y : originY + (baked.h * step) / 2;
+
   ctx.save();
   ctx.globalAlpha = alpha;
 
   for (let i = 0; i < baked.dots.length; i++) {
     const d = baked.dots[i];
-    drawDot(ctx, originX + d.x * step, originY + d.y * step, radius, d.color);
+    const px = originX + d.x * step;
+    const py = originY + d.y * step;
+    const sx = scale === 1 ? px : snapToGrid(cx + (px - cx) * scale, step);
+    const sy = scale === 1 ? py : snapToGrid(cy + (py - cy) * scale, step);
+    drawDot(ctx, sx, sy, radius, d.color);
   }
 
   ctx.restore();
@@ -160,7 +169,15 @@ export function drawBakedDots(
  * Draws flat 2D comic impact burst ticks radiating above and below a center point.
  * Useful for lock, clasp, stamp, or completion moments across project cards.
  */
-export function drawBurstTicks(ctx, cx, cy, step, progress, color = "#ffffff") {
+export function drawBurstTicks(
+  ctx,
+  cx,
+  cy,
+  step,
+  progress,
+  color = "#ffffff",
+  secondaryColor = null
+) {
   if (progress <= 0 || progress >= 1) return;
 
   const dist = step * (5 + progress * 7);
@@ -182,14 +199,15 @@ export function drawBurstTicks(ctx, cx, cy, step, progress, color = "#ffffff") {
 
   for (let i = 0; i < angles.length; i++) {
     const a = angles[i];
+    const tickColor = secondaryColor && i % 2 === 1 ? secondaryColor : color;
     const x1 = cx + Math.cos(a) * dist;
     const y1 = cy + Math.sin(a) * dist * 0.85;
-    drawDot(ctx, snapToGrid(x1, step), snapToGrid(y1, step), step * 0.3, color);
+    drawDot(ctx, snapToGrid(x1, step), snapToGrid(y1, step), step * 0.3, tickColor);
 
     if (progress < 0.65) {
       const x2 = cx + Math.cos(a) * (dist + len);
       const y2 = cy + Math.sin(a) * (dist + len) * 0.85;
-      drawDot(ctx, snapToGrid(x2, step), snapToGrid(y2, step), step * 0.22, color);
+      drawDot(ctx, snapToGrid(x2, step), snapToGrid(y2, step), step * 0.22, tickColor);
     }
   }
 

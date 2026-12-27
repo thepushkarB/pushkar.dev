@@ -9,6 +9,7 @@
 
 import OverwatcherEye from "./OverwatcherEye";
 import TicketTamerCanvas from "./TicketTamerCanvas";
+import ProhireyCanvas from "./ProhireyCanvas";
 import CollaboratorCanvas from "./CollaboratorCanvas";
 import RayibCanvas from "./RayibCanvas";
 
@@ -19,6 +20,9 @@ export default function ProjectBitmap({ projectId, accent, isHovered }) {
 
     case "ticket-tamer":
       return <TicketTamerCanvas isHovered={isHovered} />;
+
+    case "prohirey":
+      return <ProhireyCanvas isHovered={isHovered} />;
 
     case "collaborator":
       return <CollaboratorCanvas isHovered={isHovered} />;
